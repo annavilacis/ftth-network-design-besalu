@@ -1,6 +1,6 @@
 # FTTH Network Design & Deployment Planning — Besalú
 
-An end-to-end XGS-PON fibre-to-the-home (FTTH) network design and deployment planning project for Besalú, Catalonia, Spain, developed as part of the Optical Networks course (2026–2027) at Universitat Pompeu Fabra.
+An end-to-end XGS-PON fibre-to-the-home (FTTH) network design and deployment planning project for Besalú, Catalonia, Spain, developed as part of the Optical Networks course.
 
 The project combines access network engineering, geospatial design, optical power budget analysis, backhaul dimensioning, deployment planning and economic feasibility. It is an academic design proposal, not an installed commercial network.
 
@@ -80,4 +80,4 @@ The remaining project work was developed collaboratively with the COO and CFO/CM
 
 ## Academic context and limitations
 
-The eight deliverables are the original collaborative submission, preserved with their content, formatting and formulas unchanged. The design is based on academic assumptions and desktop planning. Selected infrastructure and site assumptions require verification in the field before any real deployment. The optical and financial results are those reported in the coursework; no independent recalculation or field validation is claimed.
+The design is based on academic assumptions and desktop planning. Selected infrastructure and site assumptions require verification in the field before any real deployment. The optical and financial results are those reported in the coursework; no independent recalculation or field validation is claimed.
